@@ -89,7 +89,7 @@ hr {
     background-color: var(--verde-oscuro);
 }
 .card-img-top {
-    height: 180px;     /* Ajusta la altura de todas las imágenes */
+    height: 180px;     /* Ajusta la altura de todas las imágenes */ 
     object-fit: cover; /* Recorta la imagen sin deformarla */
 }
 .card {
